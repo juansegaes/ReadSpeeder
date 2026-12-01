@@ -14,6 +14,20 @@ language-model surprisal, and punctuation. The app imports the resulting
 `.darsvp.json` file and plays it with those timings. Ordinary TXT/PDF/EPUB
 documents keep the upstream fixed-speed and smart-pause behavior.
 
+### Seeing the score
+
+The fork can render a page with every word tinted by its language-model
+surprisal — blue where the model expects the word, red where it does not. The
+example below is from *Alice's Adventures in Wonderland*; the colours use the
+same surprisal values that feed the timing weights, scaled through the book's
+own percentiles so different pages stay comparable.
+
+![One page of Alice's Adventures in Wonderland with every word tinted by its surprisal](docs/images/alice-surprisal-heatmap.png)
+
+See [docs/surprisal-heatmap.md](docs/surprisal-heatmap.md) for how the colours
+are computed, what the example shows, and why familiar text like *Alice* looks
+cooler than a book the model has not seen.
+
 ### What differs from upstream
 
 | Area | Upstream ReadSpeeder | This fork |
